@@ -14,3 +14,10 @@
 `sudo apt-get install python-pip`
 
 `sudo pip install pymongo`
+
+
+[GraphLab/Dato](https://dato.com/products/create/quick-start-guide.html)
+
+**Ubuntu**
+
+`sudo pip install graphlab-create==1.2.1`
