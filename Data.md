@@ -8,7 +8,9 @@
 
    1.1 获取某一商品在某一时间段内每天的期货数据
 
-     a. 在实现中, 以下代码用于获取某一商品以天为单位的期货数据:
+       `quote_daily(commodity_code, start_date, end_date)`
+
+     a. 在实现中, 以下代码用于获取某一商品(commodity_code)以天为单位的期货数据:
 
      `http://stock2.finance.sina.com.cn/futures/api/json.php/IndexService.getInnerFuturesDailyKLine?symbol=期货代码`
 
