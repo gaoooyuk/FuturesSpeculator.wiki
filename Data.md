@@ -14,7 +14,7 @@
 
      [Example (symbol=M0)](http://stock2.finance.sina.com.cn/futures/api/json.php/IndexService.getInnerFuturesDailyKLine?symbol=M0)
 
-     b. 通过传入ignore_before和ignore_after可以只返回特定时间段的数据. 
+     b. 通过传入start_date和end_date可以只返回特定时间段的数据. 
 
      参数格式为 DT_FMT_DATE_ONLY = '%Y-%m-%d' (e.g. '2013-11-26') 
 
