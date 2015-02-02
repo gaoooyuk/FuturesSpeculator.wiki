@@ -6,7 +6,7 @@
 
 1. 新浪期货API
 
-   1.1 获取某一商品在某一时间段内每天的期货数据
+   **1.1 获取某一商品在某一时间段内每天的期货数据**
 
        `quote_daily(commodity_code, start_date, end_date)`
 
@@ -20,7 +20,7 @@
 
      参数格式为 DT_FMT_DATE_ONLY = '%Y-%m-%d' (e.g. '2013-11-26') 
 
-   1.2 获取某一商品最新(当天或最近一个交易日)的期货数据.此API可以用做日内交易,返回以M分钟为间隔的数据.
+   **1.2 获取某一商品最新(当天或最近一个交易日)的期货数据.此API可以用做日内交易,返回以M分钟为间隔的数据.**
 
        `quote_minutes(commodity_code, minutes_interval)`
 
