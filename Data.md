@@ -30,7 +30,7 @@
 
      [Example (symbol=M0, 返回5分钟间隔数据)](http://stock2.finance.sina.com.cn/futures/api/json.php/IndexService.getInnerFuturesMiniKLine5m?symbol=M0)
 
-     b. 可选的时间间隔minutes_interval为: 5 分钟
+     b. 可选的时间间隔minutes_interval为: 5/15/30/60 分钟
 
 2. [新浪微博API](http://open.weibo.com/wiki/%E5%BE%AE%E5%8D%9AAPI) 
   
