@@ -1,11 +1,9 @@
 > Playground
 
-在Playground中, 我们使用Backtesting来对算法进行可行性验证和性能优化
+在Playground中, 我们使用Backtesting来对算法进行可行性验证和性能优化.
 
-我们通过以下数据源收集数据:
+1. 投资模拟
 
-1. 新浪期货API
+   **1.1 对某一商品(commodity_code)期货进行总投资金额不超过某一数额(initial_capital)的投资**
 
-   **1.1 获取某一商品在某一时间段内每天的期货数据**
-
-       `quote_daily(commodity_code, start_date, end_date)`
+       `invest(commodity_code, initial_capital)`
