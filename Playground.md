@@ -1,6 +1,6 @@
 > Playground
 
-数据的准备包括: 数据的收集, 清理和存储
+在Playground中, 我们使用backtesting来对算法进行可行性验证和性能优化
 
 我们通过以下数据源收集数据:
 
