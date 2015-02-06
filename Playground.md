@@ -7,3 +7,5 @@
    **1.1 对某一商品(commodity_code)期货进行总投资金额不超过某一数额(initial_capital)的投资**
 
        `invest(commodity_code, initial_capital)`
+
+   返回值: 投资ID
